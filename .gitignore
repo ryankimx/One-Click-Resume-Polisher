@@ -1,0 +1,14 @@
+Thumbs.db
+.eggs/
+__pycache__/
+.coverage
+.env
+.vscode/
+.pytest_cache/
+node_modules/
+.idea/
+venv/
+.dist/
+.build/
+.DS_Store
+*.egg-info/
